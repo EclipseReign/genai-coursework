@@ -1,0 +1,784 @@
+{
+  "description": "Paired calibration results for the abandoned Jina cutoff and the final Qwen evidence selector.",
+  "jina_score_cutoff": 0.1,
+  "jina_summary": {
+    "baseline": {
+      "hits": 8,
+      "sent": 14,
+      "required": 10,
+      "precision": 0.5714285714285714,
+      "recall": 0.8,
+      "complete_sources": 6,
+      "supported_cases": 8,
+      "no_context_for_unsupported": 2,
+      "unsupported_cases": 2,
+      "median_retrieval_ms": 647.4000000000001
+    },
+    "advanced": {
+      "hits": 3,
+      "sent": 7,
+      "required": 10,
+      "precision": 0.42857142857142855,
+      "recall": 0.3,
+      "complete_sources": 2,
+      "supported_cases": 8,
+      "no_context_for_unsupported": 2,
+      "unsupported_cases": 2,
+      "median_retrieval_ms": 3724.92
+    },
+    "relative_precision_gain": -0.25,
+    "paired_bootstrap_precision_delta_95pct": [
+      -0.4444444444444445,
+      0.3846153846153846
+    ]
+  },
+  "qwen_summary": {
+    "baseline": {
+      "hits": 8,
+      "sent": 14,
+      "required": 10,
+      "precision": 0.5714285714285714,
+      "recall": 0.8,
+      "complete_sources": 6,
+      "supported_cases": 8,
+      "no_context_for_unsupported": 2,
+      "unsupported_cases": 2,
+      "median_retrieval_ms": 447.615
+    },
+    "advanced": {
+      "hits": 9,
+      "sent": 9,
+      "required": 10,
+      "precision": 1.0,
+      "recall": 0.9,
+      "complete_sources": 7,
+      "supported_cases": 8,
+      "no_context_for_unsupported": 2,
+      "unsupported_cases": 2,
+      "median_retrieval_ms": 3566.8050000000003
+    },
+    "relative_precision_gain": 0.7500000000000001,
+    "paired_bootstrap_precision_delta_95pct": [
+      0.19999999999999996,
+      0.55
+    ]
+  },
+  "queries": [
+    {
+      "id": "cal_access",
+      "expected": [
+        "ACCESS-01"
+      ],
+      "baseline": [
+        "ACCESS-01",
+        "ACCESS-05"
+      ],
+      "jina": [
+        "ACCESS-01"
+      ],
+      "qwen": [
+        "ACCESS-01"
+      ],
+      "jina_scores": [
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.6801,
+          "in_context": true,
+          "rerank_score": 0.105046
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.59,
+          "in_context": false,
+          "rerank_score": 0.035207
+        },
+        {
+          "id": "ACCESS-05",
+          "title": "Weekday guest registration",
+          "similarity": 0.6478,
+          "in_context": false,
+          "rerank_score": 0.030195
+        },
+        {
+          "id": "ACCESS-02",
+          "title": "Weekend guest registration",
+          "similarity": 0.5897,
+          "in_context": false,
+          "rerank_score": 0.023925
+        },
+        {
+          "id": "ROOM-01",
+          "title": "Meeting room booking and cancellation",
+          "similarity": 0.5358,
+          "in_context": false,
+          "rerank_score": 0.019058
+        },
+        {
+          "id": "ROOM-05",
+          "title": "After-hours meeting room access",
+          "similarity": 0.5812,
+          "in_context": false,
+          "rerank_score": 0.013492
+        },
+        {
+          "id": "ROOM-03",
+          "title": "Quiet floor and phone booths",
+          "similarity": 0.534,
+          "in_context": false,
+          "rerank_score": 0.010595
+        },
+        {
+          "id": "SERVICE-03",
+          "title": "Parcel delivery and collection",
+          "similarity": 0.516,
+          "in_context": false,
+          "rerank_score": 0.005074
+        }
+      ]
+    },
+    {
+      "id": "cal_weekend",
+      "expected": [
+        "ACCESS-02"
+      ],
+      "baseline": [
+        "ACCESS-05",
+        "ACCESS-02",
+        "ROOM-05"
+      ],
+      "jina": [
+        "ACCESS-01",
+        "ACCESS-05"
+      ],
+      "qwen": [
+        "ACCESS-02"
+      ],
+      "jina_scores": [
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.6168,
+          "in_context": true,
+          "rerank_score": 0.127813
+        },
+        {
+          "id": "ACCESS-05",
+          "title": "Weekday guest registration",
+          "similarity": 0.6956,
+          "in_context": true,
+          "rerank_score": 0.11856
+        },
+        {
+          "id": "ACCESS-02",
+          "title": "Weekend guest registration",
+          "similarity": 0.6674,
+          "in_context": false,
+          "rerank_score": 0.090625
+        },
+        {
+          "id": "SERVICE-01",
+          "title": "Guest Wi-Fi and member network",
+          "similarity": 0.5647,
+          "in_context": false,
+          "rerank_score": -0.009929
+        },
+        {
+          "id": "ROOM-01",
+          "title": "Meeting room booking and cancellation",
+          "similarity": 0.5111,
+          "in_context": false,
+          "rerank_score": -0.014335
+        },
+        {
+          "id": "ROOM-05",
+          "title": "After-hours meeting room access",
+          "similarity": 0.6568,
+          "in_context": false,
+          "rerank_score": -0.0163
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.5665,
+          "in_context": false,
+          "rerank_score": -0.016526
+        },
+        {
+          "id": "SERVICE-03",
+          "title": "Parcel delivery and collection",
+          "similarity": 0.5147,
+          "in_context": false,
+          "rerank_score": -0.025782
+        }
+      ]
+    },
+    {
+      "id": "cal_weekday",
+      "expected": [
+        "ACCESS-05"
+      ],
+      "baseline": [
+        "ACCESS-05",
+        "ACCESS-02"
+      ],
+      "jina": [
+        "ACCESS-05",
+        "ACCESS-02",
+        "ACCESS-01"
+      ],
+      "qwen": [
+        "ACCESS-05"
+      ],
+      "jina_scores": [
+        {
+          "id": "ACCESS-05",
+          "title": "Weekday guest registration",
+          "similarity": 0.6892,
+          "in_context": true,
+          "rerank_score": 0.141263
+        },
+        {
+          "id": "ACCESS-02",
+          "title": "Weekend guest registration",
+          "similarity": 0.6574,
+          "in_context": true,
+          "rerank_score": 0.1245
+        },
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.5967,
+          "in_context": true,
+          "rerank_score": 0.115032
+        },
+        {
+          "id": "ROOM-04",
+          "title": "Podcast studio and orientation",
+          "similarity": 0.6127,
+          "in_context": false,
+          "rerank_score": 0.059998
+        },
+        {
+          "id": "SERVICE-03",
+          "title": "Parcel delivery and collection",
+          "similarity": 0.5256,
+          "in_context": false,
+          "rerank_score": 0.031031
+        },
+        {
+          "id": "SERVICE-02",
+          "title": "Printing quota and poster printing",
+          "similarity": 0.5505,
+          "in_context": false,
+          "rerank_score": 0.025152
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.547,
+          "in_context": false,
+          "rerank_score": -0.01648
+        },
+        {
+          "id": "ROOM-05",
+          "title": "After-hours meeting room access",
+          "similarity": 0.5267,
+          "in_context": false,
+          "rerank_score": -0.022635
+        }
+      ]
+    },
+    {
+      "id": "cal_badge",
+      "expected": [
+        "ACCESS-03"
+      ],
+      "baseline": [
+        "ACCESS-03"
+      ],
+      "jina": [],
+      "qwen": [
+        "ACCESS-03"
+      ],
+      "jina_scores": [
+        {
+          "id": "ACCESS-03",
+          "title": "Lost badges and replacement",
+          "similarity": 0.7554,
+          "in_context": false,
+          "rerank_score": 0.044054
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.5759,
+          "in_context": false,
+          "rerank_score": 0.019527
+        },
+        {
+          "id": "ROOM-04",
+          "title": "Podcast studio and orientation",
+          "similarity": 0.4798,
+          "in_context": false,
+          "rerank_score": 0.013901
+        },
+        {
+          "id": "SERVICE-01",
+          "title": "Guest Wi-Fi and member network",
+          "similarity": 0.5262,
+          "in_context": false,
+          "rerank_score": 0.012337
+        },
+        {
+          "id": "ROOM-01",
+          "title": "Meeting room booking and cancellation",
+          "similarity": 0.5331,
+          "in_context": false,
+          "rerank_score": 0.007103
+        },
+        {
+          "id": "ACCESS-02",
+          "title": "Weekend guest registration",
+          "similarity": 0.4802,
+          "in_context": false,
+          "rerank_score": 0.004206
+        },
+        {
+          "id": "SERVICE-03",
+          "title": "Parcel delivery and collection",
+          "similarity": 0.5191,
+          "in_context": false,
+          "rerank_score": 0.002755
+        },
+        {
+          "id": "SERVICE-02",
+          "title": "Printing quota and poster printing",
+          "similarity": 0.5019,
+          "in_context": false,
+          "rerank_score": 8.3E-05
+        }
+      ]
+    },
+    {
+      "id": "cal_quota",
+      "expected": [
+        "SERVICE-02"
+      ],
+      "baseline": [
+        "SERVICE-02"
+      ],
+      "jina": [],
+      "qwen": [],
+      "jina_scores": [
+        {
+          "id": "SERVICE-02",
+          "title": "Printing quota and poster printing",
+          "similarity": 0.6679,
+          "in_context": false,
+          "rerank_score": 0.04769
+        },
+        {
+          "id": "ACCESS-03",
+          "title": "Lost badges and replacement",
+          "similarity": 0.5385,
+          "in_context": false,
+          "rerank_score": 0.007398
+        },
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.4885,
+          "in_context": false,
+          "rerank_score": 0.006995
+        },
+        {
+          "id": "ROOM-01",
+          "title": "Meeting room booking and cancellation",
+          "similarity": 0.5283,
+          "in_context": false,
+          "rerank_score": 0.004782
+        },
+        {
+          "id": "SERVICE-03",
+          "title": "Parcel delivery and collection",
+          "similarity": 0.5427,
+          "in_context": false,
+          "rerank_score": 4.5E-05
+        },
+        {
+          "id": "ROOM-05",
+          "title": "After-hours meeting room access",
+          "similarity": 0.5049,
+          "in_context": false,
+          "rerank_score": -0.000248
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.5306,
+          "in_context": false,
+          "rerank_score": -0.006256
+        },
+        {
+          "id": "ROOM-04",
+          "title": "Podcast studio and orientation",
+          "similarity": 0.4906,
+          "in_context": false,
+          "rerank_score": -0.013155
+        }
+      ]
+    },
+    {
+      "id": "cal_room_visit",
+      "expected": [
+        "ROOM-02",
+        "ACCESS-02"
+      ],
+      "baseline": [
+        "ROOM-02",
+        "ACCESS-02",
+        "ROOM-05",
+        "ACCESS-05"
+      ],
+      "jina": [],
+      "qwen": [
+        "ROOM-02",
+        "ACCESS-02"
+      ],
+      "jina_scores": [
+        {
+          "id": "ACCESS-02",
+          "title": "Weekend guest registration",
+          "similarity": 0.6969,
+          "in_context": false,
+          "rerank_score": 0.067114
+        },
+        {
+          "id": "ACCESS-05",
+          "title": "Weekday guest registration",
+          "similarity": 0.6459,
+          "in_context": false,
+          "rerank_score": 0.04482
+        },
+        {
+          "id": "ROOM-02",
+          "title": "Meeting room capacity and equipment",
+          "similarity": 0.7183,
+          "in_context": false,
+          "rerank_score": 0.041677
+        },
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.5889,
+          "in_context": false,
+          "rerank_score": 0.015278
+        },
+        {
+          "id": "ROOM-05",
+          "title": "After-hours meeting room access",
+          "similarity": 0.6531,
+          "in_context": false,
+          "rerank_score": -0.001611
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.5669,
+          "in_context": false,
+          "rerank_score": -0.008602
+        },
+        {
+          "id": "ROOM-01",
+          "title": "Meeting room booking and cancellation",
+          "similarity": 0.6048,
+          "in_context": false,
+          "rerank_score": -0.012309
+        },
+        {
+          "id": "ROOM-03",
+          "title": "Quiet floor and phone booths",
+          "similarity": 0.5836,
+          "in_context": false,
+          "rerank_score": -0.012744
+        }
+      ]
+    },
+    {
+      "id": "cal_parcel_access",
+      "expected": [
+        "SERVICE-03",
+        "ACCESS-01"
+      ],
+      "baseline": [
+        "SERVICE-03"
+      ],
+      "jina": [
+        "SERVICE-03"
+      ],
+      "qwen": [
+        "SERVICE-03",
+        "ACCESS-01"
+      ],
+      "jina_scores": [
+        {
+          "id": "SERVICE-03",
+          "title": "Parcel delivery and collection",
+          "similarity": 0.7831,
+          "in_context": true,
+          "rerank_score": 0.110502
+        },
+        {
+          "id": "ACCESS-05",
+          "title": "Weekday guest registration",
+          "similarity": 0.5729,
+          "in_context": false,
+          "rerank_score": 0.033312
+        },
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.6008,
+          "in_context": false,
+          "rerank_score": 0.020086
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.5666,
+          "in_context": false,
+          "rerank_score": 0.017687
+        },
+        {
+          "id": "ACCESS-02",
+          "title": "Weekend guest registration",
+          "similarity": 0.537,
+          "in_context": false,
+          "rerank_score": 0.000198
+        },
+        {
+          "id": "ROOM-03",
+          "title": "Quiet floor and phone booths",
+          "similarity": 0.5344,
+          "in_context": false,
+          "rerank_score": -0.001584
+        },
+        {
+          "id": "SERVICE-02",
+          "title": "Printing quota and poster printing",
+          "similarity": 0.5311,
+          "in_context": false,
+          "rerank_score": -0.011304
+        },
+        {
+          "id": "ROOM-05",
+          "title": "After-hours meeting room access",
+          "similarity": 0.5279,
+          "in_context": false,
+          "rerank_score": -0.01622
+        }
+      ]
+    },
+    {
+      "id": "cal_loans",
+      "expected": [
+        "SERVICE-05"
+      ],
+      "baseline": [],
+      "jina": [],
+      "qwen": [
+        "SERVICE-05"
+      ],
+      "jina_scores": [
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.6071,
+          "in_context": false,
+          "rerank_score": 0.044782
+        },
+        {
+          "id": "ROOM-02",
+          "title": "Meeting room capacity and equipment",
+          "similarity": 0.5377,
+          "in_context": false,
+          "rerank_score": 0.013232
+        },
+        {
+          "id": "ACCESS-03",
+          "title": "Lost badges and replacement",
+          "similarity": 0.5266,
+          "in_context": false,
+          "rerank_score": 0.007836
+        },
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.5546,
+          "in_context": false,
+          "rerank_score": -0.00118
+        },
+        {
+          "id": "SERVICE-04",
+          "title": "Bicycle storage and charging",
+          "similarity": 0.5099,
+          "in_context": false,
+          "rerank_score": -0.015217
+        },
+        {
+          "id": "ACCESS-04",
+          "title": "Step-free entrance and restrooms",
+          "similarity": 0.5075,
+          "in_context": false,
+          "rerank_score": -0.017216
+        },
+        {
+          "id": "SERVICE-03",
+          "title": "Parcel delivery and collection",
+          "similarity": 0.5194,
+          "in_context": false,
+          "rerank_score": -0.017929
+        },
+        {
+          "id": "ROOM-01",
+          "title": "Meeting room booking and cancellation",
+          "similarity": 0.4967,
+          "in_context": false,
+          "rerank_score": -0.019502
+        }
+      ]
+    },
+    {
+      "id": "cal_missing",
+      "expected": [],
+      "baseline": [],
+      "jina": [],
+      "qwen": [],
+      "jina_scores": [
+        {
+          "id": "SERVICE-01",
+          "title": "Guest Wi-Fi and member network",
+          "similarity": 0.6087,
+          "in_context": false,
+          "rerank_score": 0.067972
+        },
+        {
+          "id": "ACCESS-02",
+          "title": "Weekend guest registration",
+          "similarity": 0.5442,
+          "in_context": false,
+          "rerank_score": 0.010951
+        },
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.5395,
+          "in_context": false,
+          "rerank_score": 0.009949
+        },
+        {
+          "id": "ACCESS-05",
+          "title": "Weekday guest registration",
+          "similarity": 0.5215,
+          "in_context": false,
+          "rerank_score": -0.002711
+        },
+        {
+          "id": "ROOM-05",
+          "title": "After-hours meeting room access",
+          "similarity": 0.5141,
+          "in_context": false,
+          "rerank_score": -0.006817
+        },
+        {
+          "id": "ROOM-01",
+          "title": "Meeting room booking and cancellation",
+          "similarity": 0.5096,
+          "in_context": false,
+          "rerank_score": -0.010295
+        },
+        {
+          "id": "SERVICE-04",
+          "title": "Bicycle storage and charging",
+          "similarity": 0.4996,
+          "in_context": false,
+          "rerank_score": -0.011304
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.5561,
+          "in_context": false,
+          "rerank_score": -0.013883
+        }
+      ]
+    },
+    {
+      "id": "cal_brand",
+      "expected": [],
+      "baseline": [],
+      "jina": [],
+      "qwen": [],
+      "jina_scores": [
+        {
+          "id": "ROOM-02",
+          "title": "Meeting room capacity and equipment",
+          "similarity": 0.4906,
+          "in_context": false,
+          "rerank_score": 0.04796
+        },
+        {
+          "id": "ACCESS-01",
+          "title": "Front desk and member access",
+          "similarity": 0.3798,
+          "in_context": false,
+          "rerank_score": 0.01147
+        },
+        {
+          "id": "SERVICE-01",
+          "title": "Guest Wi-Fi and member network",
+          "similarity": 0.406,
+          "in_context": false,
+          "rerank_score": 0.006291
+        },
+        {
+          "id": "ROOM-04",
+          "title": "Podcast studio and orientation",
+          "similarity": 0.4682,
+          "in_context": false,
+          "rerank_score": 0.004022
+        },
+        {
+          "id": "ROOM-03",
+          "title": "Quiet floor and phone booths",
+          "similarity": 0.3933,
+          "in_context": false,
+          "rerank_score": 0.002755
+        },
+        {
+          "id": "ACCESS-03",
+          "title": "Lost badges and replacement",
+          "similarity": 0.3953,
+          "in_context": false,
+          "rerank_score": 0.00155
+        },
+        {
+          "id": "SERVICE-02",
+          "title": "Printing quota and poster printing",
+          "similarity": 0.4003,
+          "in_context": false,
+          "rerank_score": -0.005409
+        },
+        {
+          "id": "SERVICE-05",
+          "title": "Day passes and equipment loans",
+          "similarity": 0.4216,
+          "in_context": false,
+          "rerank_score": -0.009024
+        }
+      ]
+    }
+  ]
+}

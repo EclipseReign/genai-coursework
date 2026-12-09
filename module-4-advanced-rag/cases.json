@@ -1,0 +1,354 @@
+[
+  {
+    "split": "calibration",
+    "category": "lookup",
+    "id": "cal_access",
+    "question": "At what hour does reception open on a weekday?",
+    "expected": [
+      "ACCESS-01"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "contrast",
+    "id": "cal_weekend",
+    "question": "Can someone on the Standard tier host a visitor on a Saturday?",
+    "expected": [
+      "ACCESS-02"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "contrast",
+    "id": "cal_weekday",
+    "question": "How many visitors can a Studio subscriber sponsor on a Tuesday?",
+    "expected": [
+      "ACCESS-05"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "paraphrase",
+    "id": "cal_badge",
+    "question": "I misplaced my entry card. What will a permanent new one cost?",
+    "expected": [
+      "ACCESS-03"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "paraphrase",
+    "id": "cal_quota",
+    "question": "Do unused printing allowances roll over to the next month?",
+    "expected": [
+      "SERVICE-02"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "multi",
+    "id": "cal_room_visit",
+    "question": "What is Basin Room's headcount limit, and how do I register a Sunday visitor?",
+    "expected": [
+      "ROOM-02",
+      "ACCESS-02"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "multi",
+    "id": "cal_parcel_access",
+    "question": "How much can a parcel weigh, and when does reception close during the work week?",
+    "expected": [
+      "SERVICE-03",
+      "ACCESS-01"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "lookup",
+    "id": "cal_loans",
+    "question": "What must I leave with the desk when I check out a USB-C adapter?",
+    "expected": [
+      "SERVICE-05"
+    ]
+  },
+  {
+    "split": "calibration",
+    "category": "unsupported",
+    "id": "cal_missing",
+    "question": "Can I use my membership at a Canal Works site in Osaka?",
+    "expected": []
+  },
+  {
+    "split": "calibration",
+    "category": "unsupported",
+    "id": "cal_brand",
+    "question": "Is the video conferencing camera made by Logitech?",
+    "expected": []
+  },
+  {
+    "split": "evaluation",
+    "category": "lookup",
+    "id": "access_hours",
+    "question": "What time does member badge access end?",
+    "expected": [
+      "ACCESS-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "lookup",
+    "id": "lost_badge",
+    "question": "When must I return the temporary badge?",
+    "expected": [
+      "ACCESS-03"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "lookup",
+    "id": "cancel",
+    "question": "How many hours in advance do I cancel a meeting room to get my credit back?",
+    "expected": [
+      "ROOM-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "lookup",
+    "id": "room_gear",
+    "question": "Does Lock Room have a whiteboard and a USB-C display?",
+    "expected": [
+      "ROOM-02"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "lookup",
+    "id": "parcel_size",
+    "question": "What is the maximum weight for a delivered parcel?",
+    "expected": [
+      "SERVICE-03"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "lookup",
+    "id": "color",
+    "question": "How much does an A3 poster cost at the desk?",
+    "expected": [
+      "SERVICE-02"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "paraphrase",
+    "id": "step_free",
+    "question": "Which door should somebody use to enter the building without climbing stairs?",
+    "expected": [
+      "ACCESS-04"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "paraphrase",
+    "id": "talk",
+    "question": "I need a place to make a short call without bothering people upstairs. Where can I go?",
+    "expected": [
+      "ROOM-03"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "paraphrase",
+    "id": "recording",
+    "question": "What training must I do before I can reserve a session to record an audio show?",
+    "expected": [
+      "ROOM-04"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "paraphrase",
+    "id": "wireless",
+    "question": "How do visiting coworkers get online? Do they need a shared secret?",
+    "expected": [
+      "SERVICE-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "paraphrase",
+    "id": "bike",
+    "question": "Where can I leave my two-wheeler while I work, and can I plug it in?",
+    "expected": [
+      "SERVICE-04"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "paraphrase",
+    "id": "one_day",
+    "question": "What comes with paying to work here for just one day?",
+    "expected": [
+      "SERVICE-05"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "contrast",
+    "id": "weekend_deadline",
+    "question": "I am a Studio member inviting someone on Sunday. What is my deadline to put them on the list?",
+    "expected": [
+      "ACCESS-02"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "contrast",
+    "id": "weekday_desk",
+    "question": "My guest is visiting on a workday. Do they sign in at the desk or in the portal?",
+    "expected": [
+      "ACCESS-05"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "contrast",
+    "id": "room_late",
+    "question": "Can a late room reservation let me stay in the building after ten at night?",
+    "expected": [
+      "ROOM-05"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "contrast",
+    "id": "no_show",
+    "question": "What happens to my booking and credit if no one checks in within fifteen minutes?",
+    "expected": [
+      "ROOM-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "contrast",
+    "id": "parcel_receipt",
+    "question": "Will reception sign for registered mail addressed to a Studio member?",
+    "expected": [
+      "SERVICE-03"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "contrast",
+    "id": "quota",
+    "question": "What is the monthly black-and-white quota for Studio compared with Standard?",
+    "expected": [
+      "SERVICE-02"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "multi",
+    "id": "day_access",
+    "question": "What does a day pass cost, and what are the weekday hours for day pass visitors?",
+    "expected": [
+      "SERVICE-05",
+      "ACCESS-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "multi",
+    "id": "sunday_room",
+    "question": "Does a booked room get me into the building after 10 p.m., and how early do I register a Sunday guest?",
+    "expected": [
+      "ROOM-05",
+      "ACCESS-02"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "multi",
+    "id": "gear_credit",
+    "question": "Which room seats eight, and how late can I cancel without losing the credit?",
+    "expected": [
+      "ROOM-02",
+      "ROOM-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "multi",
+    "id": "doors",
+    "question": "Which door is step-free, and where do I meet a visitor on Saturday?",
+    "expected": [
+      "ACCESS-04",
+      "ACCESS-02"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "multi",
+    "id": "badges_with_hours",
+    "question": "What do I bring to obtain a temporary replacement badge, and what hours is the front desk staffed?",
+    "expected": [
+      "ACCESS-03",
+      "ACCESS-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "multi",
+    "id": "poster_internet",
+    "question": "How much does an A3 print cost and what Wi-Fi network should my visitor use?",
+    "expected": [
+      "SERVICE-02",
+      "SERVICE-01"
+    ]
+  },
+  {
+    "split": "evaluation",
+    "category": "unsupported",
+    "id": "dental",
+    "question": "Does membership include reimbursement for dental work?",
+    "expected": []
+  },
+  {
+    "split": "evaluation",
+    "category": "unsupported",
+    "id": "wall_clock",
+    "question": "What manufacturer made Basin Room's HDMI display?",
+    "expected": []
+  },
+  {
+    "split": "evaluation",
+    "category": "unsupported",
+    "id": "studio_thermostat",
+    "question": "Which thermostat setting does the podcast studio start at?",
+    "expected": []
+  },
+  {
+    "split": "evaluation",
+    "category": "unsupported",
+    "id": "notice_period",
+    "question": "Is there a fee for ending my membership before renewal?",
+    "expected": []
+  },
+  {
+    "split": "evaluation",
+    "category": "unsupported",
+    "id": "parking",
+    "question": "How can I reserve a car parking spot and what does it cost?",
+    "expected": []
+  },
+  {
+    "split": "evaluation",
+    "category": "unsupported",
+    "id": "mail_volume",
+    "question": "How many business parcels may I receive in one calendar month?",
+    "expected": []
+  }
+]

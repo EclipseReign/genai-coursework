@@ -4,6 +4,8 @@ Canal Works is a local question-and-answer tool for a fictional coworking space.
 
 [Watch the narrated demonstration](https://github.com/EclipseReign/genai-coursework/releases/download/module-3-rag-demo-v1/canal-works-rag-demo.mp4)
 
+[Module 4 experiment and optional evidence selection mode](../module-4-advanced-rag/REPORT.md)
+
 ## Run locally
 
 Tested on Windows x64 with Python 3.12, [llama.cpp b12442](https://github.com/ggml-org/llama.cpp/releases/tag/b12442), CPU embeddings, and Vulkan chat inference. CPU-only inference is also supported by llama.cpp. The model files take about 2.6 GB on disk and require no API key. The demo used a GTX 1650 with 4 GB of VRAM.

@@ -38,15 +38,19 @@ function renderResult(result) {
     sources.append(detail);
   }
 
+  const method = result.retrieval_mode === "select"
+    ? "Vector search and evidence selection"
+    : "Cosine similarity";
   document.querySelector("#search-metrics").textContent =
-    `Cosine similarity · ${result.metrics.search_ms} ms retrieval · ${result.metrics.total_ms} ms total`;
+    `${method} · ${result.metrics.search_ms} ms retrieval · ${result.metrics.total_ms} ms total`;
   const matches = document.querySelector("#matches");
   matches.replaceChildren();
   for (const match of result.retrieved) {
     const item = make("li", "");
+    const scores = match.similarity.toFixed(3);
     item.append(
       make("span", `${match.id} · ${match.title}`),
-      make("span", `${match.similarity.toFixed(3)} · ${match.in_context ? "sent to model" : "below cutoff"}`, "match-info")
+      make("span", `${scores} · ${match.in_context ? "sent to model" : "excluded"}`, "match-info")
     );
     matches.append(item);
   }
